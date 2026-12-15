@@ -3,7 +3,7 @@ title: "5 Awesome Things about Edward ..."
 description: "He’s Old School and I like It! Even when Bella is Wanting to Have Sex with Him, He Pushes Her Away. Why Does He Push Her Away? Wouldn’t Most Guys Just Take It?"
 url: "https://twilight.allwomenstalk.com/5-awesome-things-about-edward/"
 category: "twilight"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 5 Awesome Things about Edward ...
@@ -24,13 +24,13 @@ Top Photo Credit: [withlove.erin](https://www.flickr.com/photos/24392271@N04/294
 
 ## Related Posts
 
-- [what do vampires smell like](https://twilight.allwomenstalk.com/5-reasons-vampires-are-cool/)
 - [5 Reasons to Love Edward ...](https://twilight.allwomenstalk.com/5-reasons-to-love-edward/)
-- [my werewolf boyfriend](https://twilight.allwomenstalk.com/5-reasons-to-love-your-werewolf-boyfriend/)
-- [5 Reasons I like Older Horror Film ...](https://twilight.allwomenstalk.com/5-reasons-i-like-older-horror-film/)
+- [5 Reasons I like Graveyards ...](https://twilight.allwomenstalk.com/5-reasons-i-like-graveyards/)
 - [le smoky hollywood](https://twilight.allwomenstalk.com/5-things-about-aliens-i-like/)
 - [5 Reasons to like Vampires ...](https://twilight.allwomenstalk.com/5-reasons-to-like-vampires/)
-- [5 Reasons I like Graveyards ...](https://twilight.allwomenstalk.com/5-reasons-i-like-graveyards/)
+- [my werewolf boyfriend](https://twilight.allwomenstalk.com/5-reasons-to-love-your-werewolf-boyfriend/)
+- [what do vampires smell like](https://twilight.allwomenstalk.com/5-reasons-vampires-are-cool/)
+- [5 Reasons I like Older Horror Film ...](https://twilight.allwomenstalk.com/5-reasons-i-like-older-horror-film/)
 - [jacob is cool](https://twilight.allwomenstalk.com/5-cool-things-about-jacob/)
 - [5 Reasons I Liked the Host ...](https://twilight.allwomenstalk.com/5-reasons-i-liked-the-host/)
 - [watch twilight 5](https://twilight.allwomenstalk.com/5-reasons-to-watch-new-moon/)

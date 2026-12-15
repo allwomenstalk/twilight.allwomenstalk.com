@@ -3,7 +3,7 @@ title: "Should Bella Choose Edward or Jacob?"
 description: "Warning: There may be some spoiler alerts in here. Okay, so, should Bella have chosen Edward or Jacob? We all have our beliefs and thoughts of what and who…"
 url: "https://twilight.allwomenstalk.com/should-bella-choose-edward-or-jacob/"
 category: "twilight"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # Should Bella Choose Edward or Jacob?
@@ -20,15 +20,15 @@ I believe she led Jacob on and that, in my book, is wrong. However, it all went 
 ## Related Posts
 
 - [Hand Care: do Your Hands Make You Look Older?](https://allwomenstalk.com/hand-care-do-your-hands-make-you-look-older/)
-- [Good Story or Pain Release?](https://allwomenstalk.com/good-story-or-pain-release/)
 - [Please Help!! Im Confused?!?](https://weightloss.allwomenstalk.com/please-help-im-confused/)
-- [christmas at the jersey shore](https://celebs.allwomenstalk.com/jersey-shore-christmas-ornaments-yes-or-no-way/)
-- [Boyfriend for 15 Minutes?](https://allwomenstalk.com/boyfriend-for-15-minutes/)
-- [How is This Socially Acceptable?](https://allwomenstalk.com/how-is-this-socially-acceptable/)
-- [Where Have I Been?](https://allwomenstalk.com/where-have-i-been/)
-- [Would You Buy a Pen That Eva Green Was Promoting?](https://celebs.allwomenstalk.com/eva-promotes-a-pen/)
 - [What Did I do?](https://allwomenstalk.com/what-did-i-do/)
+- [Good Story or Pain Release?](https://allwomenstalk.com/good-story-or-pain-release/)
 - [Candy?](https://allwomenstalk.com/candy/)
+- [Would You Buy a Pen That Eva Green Was Promoting?](https://celebs.allwomenstalk.com/eva-promotes-a-pen/)
+- [Where Have I Been?](https://allwomenstalk.com/where-have-i-been/)
+- [Boyfriend for 15 Minutes?](https://allwomenstalk.com/boyfriend-for-15-minutes/)
+- [christmas at the jersey shore](https://celebs.allwomenstalk.com/jersey-shore-christmas-ornaments-yes-or-no-way/)
+- [How is This Socially Acceptable?](https://allwomenstalk.com/how-is-this-socially-acceptable/)
 - [5 Reasons Girls Love Robert Pattinson ...](https://twilight.allwomenstalk.com/5-reasons-girls-love-robert-pattinson/)
 - [5 Reasons Girls Love Edward ...](https://twilight.allwomenstalk.com/5-reasons-girls-love-edward/)
 

@@ -3,7 +3,7 @@ title: "5 Spooky Pumpkin Designs ..."
 description: "Vampire Carved; Classic Black Cat; Frankenstein; An Owl; Haunted House"
 url: "https://twilight.allwomenstalk.com/5-spooky-pumpkin-designs/"
 category: "twilight"
-last_updated: "2026-11-10"
+last_updated: "2026-12-15"
 ---
 
 # 5 Spooky Pumpkin Designs ...
