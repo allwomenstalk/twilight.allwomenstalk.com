@@ -3,7 +3,7 @@ title: "5 Cool Songs by Korn for a Vampire ..."
 description: "Freak on a Leash; One; Evolution; Word up; All in the Family"
 url: "https://twilight.allwomenstalk.com/5-cool-songs-by-korn-for-a-vampire/"
 category: "twilight"
-last_updated: "2026-12-16"
+last_updated: "2026-12-17"
 ---
 
 # 5 Cool Songs by Korn for a Vampire ...
@@ -36,16 +36,16 @@ Top Photo Credit: [bizarre ink](https://www.flickr.com/photos/23825109@N03/22749
 
 ## Related Posts
 
-- [i like some of the gaga songs](https://celebs.allwomenstalk.com/favourite-lady-gaga-songs/)
-- [Exercise Music: 9 New Workout Songs to Boost Your ...](https://health.allwomenstalk.com/exercise-music-new-workout-songs-to-boost-your-energy/)
-- [music plants like](https://gardening.allwomenstalk.com/5-songs-your-plants-will-like/)
-- [the best movie songs](https://movies.allwomenstalk.com/incredibly-moving-movie-theme-songs/)
-- [songs to blast](https://lifestyle.allwomenstalk.com/songs-to-blast-while-in-the-car/)
-- [9 Musicals I Never Tire of ...](https://movies.allwomenstalk.com/musicals-i-never-tire-of/)
 - [upbeat work music](https://weightloss.allwomenstalk.com/upbeat-songs-to-work-out-to/)
-- [katy perry tracklist](https://lifestyle.allwomenstalk.com/katy-perry-songs-i-love/)
 - [popular songs 2011](https://wedding.allwomenstalk.com/fabulous-inspiring-wedding-songs-of/)
 - [happy songs to start the day](https://lifestyle.allwomenstalk.com/best-songs-to-make-your-day-better/)
+- [songs to blast](https://lifestyle.allwomenstalk.com/songs-to-blast-while-in-the-car/)
+- [music plants like](https://gardening.allwomenstalk.com/5-songs-your-plants-will-like/)
+- [Exercise Music: 9 New Workout Songs to Boost Your ...](https://health.allwomenstalk.com/exercise-music-new-workout-songs-to-boost-your-energy/)
+- [9 Musicals I Never Tire of ...](https://movies.allwomenstalk.com/musicals-i-never-tire-of/)
+- [katy perry tracklist](https://lifestyle.allwomenstalk.com/katy-perry-songs-i-love/)
+- [i like some of the gaga songs](https://celebs.allwomenstalk.com/favourite-lady-gaga-songs/)
+- [the best movie songs](https://movies.allwomenstalk.com/incredibly-moving-movie-theme-songs/)
 - [Top 5 Werewolves in Twilight ...](https://twilight.allwomenstalk.com/top-5-werewolves-in-twilight/)
 - [5 Very Top Villains from Twilight ...](https://twilight.allwomenstalk.com/5-villains-from-twilight/)
 
