@@ -3,7 +3,7 @@ title: "How Did Alice Become a Vampire?"
 description: "Hi again to all of my fellow Twilight fans. What did you think of the new movie release of Eclipse? As always, I didn’t think it was as good as the book, but…"
 url: "https://twilight.allwomenstalk.com/how-did-alice-become-a-vampire/"
 category: "twilight"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # How Did Alice Become a Vampire?
@@ -22,14 +22,14 @@ Top Photo Credit: [smileygirl8299](https://www.flickr.com/photos/45811463@N05/42
 
 - [who did carlisle turn into a vampire](https://twilight.allwomenstalk.com/how-did-rosalie-become-a-vampire/)
 - [bella chooses edward](https://twilight.allwomenstalk.com/should-bella-choose-edward-or-jacob/)
-- [Where Have I Been?](https://allwomenstalk.com/where-have-i-been/)
-- [What Did I do?](https://allwomenstalk.com/what-did-i-do/)
-- [Hand Care: do Your Hands Make You Look Older?](https://allwomenstalk.com/hand-care-do-your-hands-make-you-look-older/)
 - [Please Help!! Im Confused?!?](https://weightloss.allwomenstalk.com/please-help-im-confused/)
-- [Good Story or Pain Release?](https://allwomenstalk.com/good-story-or-pain-release/)
-- [Would You Buy a Pen That Eva Green Was Promoting?](https://celebs.allwomenstalk.com/eva-promotes-a-pen/)
-- [christmas at the jersey shore](https://celebs.allwomenstalk.com/jersey-shore-christmas-ornaments-yes-or-no-way/)
+- [What Did I do?](https://allwomenstalk.com/what-did-i-do/)
 - [Candy?](https://allwomenstalk.com/candy/)
+- [Where Have I Been?](https://allwomenstalk.com/where-have-i-been/)
+- [Good Story or Pain Release?](https://allwomenstalk.com/good-story-or-pain-release/)
+- [christmas at the jersey shore](https://celebs.allwomenstalk.com/jersey-shore-christmas-ornaments-yes-or-no-way/)
+- [Would You Buy a Pen That Eva Green Was Promoting?](https://celebs.allwomenstalk.com/eva-promotes-a-pen/)
+- [Hand Care: do Your Hands Make You Look Older?](https://allwomenstalk.com/hand-care-do-your-hands-make-you-look-older/)
 - [A Biography on Robert Pattinson ...](https://twilight.allwomenstalk.com/a-biography-on-robert-pattinson/)
 - [A Biography on Bella Swan (the Twilight Character,...](https://twilight.allwomenstalk.com/a-biography-on-bella-swan-the-twilight-character-not-kristen-stewert/)
 

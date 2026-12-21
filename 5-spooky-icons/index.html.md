@@ -3,7 +3,7 @@ title: "5 Spooky Icons ..."
 description: "Spiders; Bats; Cobras; Goat Sucker; Vampire"
 url: "https://twilight.allwomenstalk.com/5-spooky-icons/"
 category: "twilight"
-last_updated: "2026-12-17"
+last_updated: "2026-12-21"
 ---
 
 # 5 Spooky Icons ...
