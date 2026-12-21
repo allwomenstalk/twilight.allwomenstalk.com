@@ -841,64 +841,6 @@ article.post img {
 #aws-pip-viral.aws-pip-done {
     pointer-events: none;
 }
-/* PiP card: dark fade, then a bottom stack of title (max 3 lines, ellipsis)
-   and a CTA pill. The whole card is the link; the pill is its visible cue. */
-#aws-pip-viral .aws-pip-shade {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 30%, rgba(0, 0, 0, .55) 60%, rgba(0, 0, 0, .88));
-}
-#aws-pip-viral .aws-pip-body {
-    position: absolute;
-    left: 10px;
-    right: 10px;
-    bottom: 10px;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-}
-#aws-pip-viral .aws-pip-title {
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 3;
-    line-clamp: 3;
-    overflow: hidden;
-    max-height: 3.6em;
-    width: 100%;
-    font-size: 13px;
-    line-height: 1.2;
-    font-weight: 700;
-    letter-spacing: -.01em;
-    text-align: left;
-    color: #fff;
-    text-shadow: 0 2px 8px rgba(2, 6, 23, .7);
-    overflow-wrap: anywhere;
-}
-#aws-pip-viral .aws-pip-cta {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    height: 24px;
-    padding: 0 10px;
-    border-radius: 999px;
-    background: #C2185B;
-    color: #fff;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: .02em;
-    line-height: 1;
-    transition: background-color .15s ease;
-}
-#aws-pip-viral a:hover .aws-pip-cta,
-#aws-pip-viral a:focus-visible .aws-pip-cta {
-    background: #E6337A;
-}
-@media (min-width: 640px) {
-    #aws-pip-viral .aws-pip-title {
-        font-size: 14px;
-    }
-}
 .aws-pip-seq-image,
 .aws-pip-seq-word {
     opacity: 0;
@@ -1038,7 +980,7 @@ article.post img {
 @font-face { font-family: "Space Grotesk"; font-style: normal; font-weight: 400 700; font-display: swap; src: url("/fonts/space-grotesk-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: "Bricolage Grotesque"; font-style: normal; font-weight: 400 800; font-display: swap; src: url("/fonts/bricolage-grotesque-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 /* Visitor theme variables come from src/js/lib/spin-themes.js; these defaults
-   equal the default (reference) theme so the no-JavaScript render matches. */
+   equal the archive default (ARCHIVE_SPIN_THEME: reference state, site font) so the no-JavaScript render matches. */
 .spins-archive {
     --spins-blue: #2B3BE5;
     --spins-cream: #F4F1EA;
@@ -1057,10 +999,10 @@ article.post img {
     --spins-stack-2: rgba(43,59,229,0.16);
     --spins-stack-3: rgba(43,59,229,0.07);
     --spins-radius: 40px;
-    --spins-head-font: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
-    --spins-body-font: "Geist", "Helvetica Neue", Arial, sans-serif;
+    --spins-head-font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
+    --spins-body-font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
     --spins-head-weight: 800;
-    --spins-head-tracking: -0.04em;
+    --spins-head-tracking: -0.03em;
     --spins-title-scale: 1;
     --spins-page: var(--bg, #f9fafb);
     --spins-page-text: var(--text, #111827);
@@ -1082,6 +1024,41 @@ article.post img {
 }
 .spins-archive-page .spins-archive-intro { color: var(--spins-page-muted); }
 .spins-archive-wrap { max-width: 1200px; margin: 0 auto; padding: 0 1rem; box-sizing: border-box; }
+/* Page band: the category-page header (awt-band / awt-cat-hero) with a
+   type-set title instead of a wordmark. */
+.spins-band-head { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.spins-band-kicker {
+    margin: 0; font: 500 13px/1.2 "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    letter-spacing: .14em; text-transform: uppercase; opacity: .8;
+}
+.awt-cat-hero .spins-band-title { margin: 0; line-height: 0; }
+.spins-band-title .spins-wm { height: clamp(110px, 19vw, 260px); width: auto; max-width: 100%; }
+@keyframes spins-wm-flk { 0% { opacity: 0 } 4% { opacity: 1 } 5% { opacity: 0 } 8% { opacity: .9 } 9% { opacity: 0 } 12% { opacity: 1 } 13% { opacity: .3 } 16% { opacity: 1 } 82% { opacity: 1 } 83% { opacity: .2 } 85% { opacity: 1 } 90% { opacity: 0 } 100% { opacity: 0 } }
+.spins-wm .wm-col { animation: spins-wm-flk 5.2s steps(1, end) infinite both; }
+@media (prefers-reduced-motion: reduce) { .spins-wm .wm-col { animation: none !important; opacity: 1 !important; } }
+/* Category rail: the site's wordmark chips, filled with each category's
+   band and ink. While one is chosen the others step back and it gets a ring. */
+.spins-cats { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; max-width: 72rem; margin: 0 auto 2rem; }
+.spins-cats button { font: inherit; cursor: pointer; }
+.spins-cat-all {
+    display: flex; align-items: center; height: 40px; padding: 0 16px; border-radius: 10px;
+    border: 1.5px solid var(--spins-page-text); background: transparent; color: var(--spins-page-text);
+    font-size: 14px !important; font-weight: 700 !important;
+}
+.spins-cat-all[aria-pressed="true"] { background: var(--spins-page-text); color: var(--spins-page); }
+.spins-cats .spins-cat, [data-theme="dark"] .spins-cats .spins-cat { gap: 8px; border-color: var(--c); background: var(--c); color: var(--k); transition: transform .2s cubic-bezier(.2,.7,.2,1), opacity .2s ease, box-shadow .2s ease; }
+.spins-cat:hover { transform: translateY(-2px); }
+.spins-cats:has(.spins-cat[aria-pressed="true"]) .spins-cat[aria-pressed="false"] { opacity: .45; }
+.spins-cats:has(.spins-cat[aria-pressed="true"]) .spins-cat[aria-pressed="false"]:hover { opacity: 1; }
+.spins-cats .spins-cat[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--spins-page), 0 0 0 4px var(--c); }
+.spins-cat-name { font-size: 14px; font-weight: 700; }
+.spins-cat-count { font: 500 12px/1 "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace; opacity: .75; }
+.spins-cat-all:focus-visible, .spins-cat:focus-visible { outline: 3px solid var(--spins-page-text); outline-offset: 2px; }
+@media (max-width: 640px) {
+    .spins-cats { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; margin: 0 -1rem 1.5rem; padding: 0 1rem; }
+    .spins-cats::-webkit-scrollbar { display: none; }
+    .spins-cats > * { flex: none; }
+}
 .spins-archive .spins-track-list {
     display: grid; grid-template-columns: repeat(auto-fill, minmax(min(320px, 100%), 1fr)); gap: 30px 26px;
     align-items: start; overflow: visible; padding: .5rem 15px 2rem 0; scroll-snap-type: none;
@@ -1117,6 +1094,21 @@ article.post img {
     font-size: clamp(10px, 3.16cqi, 12px); font-weight: 400; letter-spacing: .08em;
 }
 .spins-archive .spins-grid-card .spins-card-top > span { opacity: .8; }
+/* Category chip (filled with the card's ink, wordmark in the band colour)
+   with the story's own topic right beside it. The top row sits above the
+   full-card button so the chip can link to its category. */
+.spins-archive .spins-grid-card .spins-card-top { z-index: 3; pointer-events: none; }
+.spins-archive .spins-grid-card .spins-card-top > .spins-card-tags { opacity: 1; }
+.spins-card-tags { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.spins-card-cat {
+    flex: none; display: inline-flex; align-items: center; height: clamp(28px, 8.8cqi, 34px); padding: 0 10px; border-radius: 8px;
+    background: var(--spins-card-fg); color: var(--spins-card-color) !important; text-decoration: none; pointer-events: auto;
+    font-weight: 700; letter-spacing: 0; transition: transform .2s cubic-bezier(.2,.7,.2,1);
+}
+.spins-card-cat:hover { transform: translateY(-1px); }
+.spins-card-cat:focus-visible { outline: 2px solid var(--spins-card-fg); outline-offset: 2px; }
+.spins-card-cat .awt-wm { height: clamp(16px, 5.3cqi, 20px); width: auto; }
+.spins-card-topic { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; text-transform: uppercase; opacity: .85; }
 .spins-archive .spins-grid-card .spins-card-number {
     position: static; margin: min(21px, 5.5cqi) 0 0; color: var(--spins-card-accent);
     font-family: var(--spins-head-font); font-size: min(88px, 23.16cqi); font-weight: var(--spins-head-weight);
@@ -1478,4 +1470,17 @@ article.post img {
         padding: 0.35rem 0.5rem;
     }
 }
-
+/* YouTube in posts: bleeds past the column padding on phones and runs
+   oversized past the 36rem text column on desktop, centred on it. */
+.post .awt-video {
+    margin: 1.5rem -1rem;
+}
+@media (min-width: 1024px) {
+    article.post:has(.awt-video) { overflow: visible; }
+    .post .awt-video {
+        --awt-video-w: min(60rem, calc(100vw - 4rem));
+        width: var(--awt-video-w);
+        margin: 2.5rem calc((100% - var(--awt-video-w)) / 2);
+    }
+    .post .awt-video amp-youtube { border-radius: 0.5rem; overflow: hidden; }
+}
